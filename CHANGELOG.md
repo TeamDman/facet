@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Teamy Jiff 1 support — 2026-11-26
+
+- Replace the `jiff02` feature with `jiff` for Jiff 1.x timestamp, zoned date-time, and civil date/time reflection.
+- Publish Core/Path/Reflect/Solver/Pretty rc.9 and Facet/Error/Default rc.11 as one compatible family.
+
 ### Teamy path proxies and reflection safety — 2026-11-17
 
 - Publish Core/Path/Reflect/Solver/Pretty rc.8 and Facet/Error/Default rc.10 with coherent exact dependency pins. Unchanged derive packages remain at rc.9, and macro parsing/types remain at rc.7.

@@ -1,6 +1,6 @@
 [package]
 name = "teamy-facet"
-version = "0.50.0-rc.10"
+version = "0.50.0-rc.11"
 edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
@@ -37,7 +37,7 @@ all-impls = [
   "uuid",
   "ulid",
   "ordered-float",
-  "jiff02",
+  "jiff",
   "time",
   "chrono",
   "url",
@@ -78,7 +78,7 @@ tendril = ["facet-core/tendril"] # Provide Facet trait implementations for tendr
 ordered-float = [
   "facet-core/ordered-float",
 ] # Provide Facet trait implementations for ordered_float types
-jiff02 = ["facet-core/jiff02"] # Provide Facet trait implementations for jiff crate types
+jiff = ["facet-core/jiff"] # Provide Facet trait implementations for jiff 1 types
 time = ["facet-core/time"] # Provide Facet trait implementations for time crate types
 chrono = ["facet-core/chrono"] # Provide Facet trait implementations for chrono crate types
 url = ["facet-core/url"] # Provide Facet trait implementations for url::Url
@@ -139,9 +139,9 @@ autocfg = { workspace = true }
 name = "facet"
 
 [dependencies]
-facet-core = { package = "teamy-facet-core", path = "../facet-core", version = "=0.50.0-rc.8", default-features = false }
+facet-core = { package = "teamy-facet-core", path = "../facet-core", version = "=0.50.0-rc.9", default-features = false }
 facet-macros = { package = "teamy-facet-macros", path = "../facet-macros", version = "=0.50.0-rc.9", default-features = false }
-facet-reflect = { package = "teamy-facet-reflect", path = "../facet-reflect", version = "=0.50.0-rc.8", optional = true }
+facet-reflect = { package = "teamy-facet-reflect", path = "../facet-reflect", version = "=0.50.0-rc.9", optional = true }
 static_assertions = { workspace = true, optional = true }
 
 [dev-dependencies]

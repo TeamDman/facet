@@ -1,6 +1,6 @@
 [package]
 name = "teamy-facet-reflect"
-version = "0.50.0-rc.8"
+version = "0.50.0-rc.9"
 edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
@@ -36,15 +36,15 @@ camino = [
 uuid = ["alloc", "facet-core/uuid"] # Enable Facet implementation for UUID types
 ulid = ["alloc", "facet-core/ulid"] # Enable Facet implementation for ULID types
 time = ["facet-core/time"] # Enable Facet implementation for time types
-jiff02 = ["facet-core/jiff02"] # Enable Facet implementation for jiff 0.2 types
+jiff = ["facet-core/jiff"] # Enable Facet implementations for Jiff 1 types
 fn-ptr = ["facet-core/fn-ptr"] # Enable Facet implementation for function pointers
 
 [lib]
 name = "facet_reflect"
 
 [dependencies]
-facet-core = { package = "teamy-facet-core", path = "../facet-core", version = "=0.50.0-rc.8", default-features = false }
-facet-path = { package = "teamy-facet-path", version = "=0.50.0-rc.8", path = "../facet-path", default-features = false }
+facet-core = { package = "teamy-facet-core", path = "../facet-core", version = "=0.50.0-rc.9", default-features = false }
+facet-path = { package = "teamy-facet-path", version = "=0.50.0-rc.9", path = "../facet-path", default-features = false }
 hashbrown = "0.17"
 smallvec = "^2.0.0-alpha.10"
 regex = { version = "1", default-features = false, features = ["std"], optional = true }
